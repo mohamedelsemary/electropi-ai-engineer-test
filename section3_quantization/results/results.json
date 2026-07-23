@@ -1,0 +1,30 @@
+{
+  "full": {
+    "mode": "full",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_weight_size_gb": 3.087,
+    "peak_vram_gb": 3.111,
+    "avg_tokens_per_sec": 22.32,
+    "prompts": [
+      {"prompt": "What is the capital of Egypt, and what is it known for?", "tokens_per_sec": 18.78},
+      {"prompt": "If a train travels 60 km in 45 minutes, what is its average speed in km/h? Show your reasoning.", "tokens_per_sec": 22.24},
+      {"prompt": "Write a Python function that returns the nth Fibonacci number using recursion.", "tokens_per_sec": 22.82},
+      {"prompt": "Summarize the following in exactly two sentences: ...", "tokens_per_sec": 23.19},
+      {"prompt": "Give three tips for someone learning to cook rice for the first time.", "tokens_per_sec": 24.2}
+    ]
+  },
+  "quantized": {
+    "mode": "quantized",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_weight_size_gb": 1.122,
+    "peak_vram_gb": 1.197,
+    "avg_tokens_per_sec": 12.51,
+    "prompts": [
+      {"prompt": "What is the capital of Egypt, and what is it known for?", "tokens_per_sec": 11.3},
+      {"prompt": "If a train travels 60 km in 45 minutes, what is its average speed in km/h? Show your reasoning.", "tokens_per_sec": 12.88},
+      {"prompt": "Write a Python function that returns the nth Fibonacci number using recursion.", "tokens_per_sec": 12.98},
+      {"prompt": "Summarize the following in exactly two sentences: ...", "tokens_per_sec": 11.19},
+      {"prompt": "Give three tips for someone learning to cook rice for the first time.", "tokens_per_sec": 12.98}
+    ]
+  }
+}

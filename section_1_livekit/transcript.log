@@ -1,0 +1,69 @@
+(.venv) PS C:\Users\Mohamed Elsemary\Desktop\ElectroPi_AI_Test> python section_1_livekit\main.py
+============================================================
+  Welcome to the LiveKit Agent Assistant!        
+   (Type 'exit' or 'quit' anytime to end the chat session)  
+============================================================
+⏳ [Agent is initializing and preparing greeting]...
+ [Agent]: Hi there! Nice to meet you. How can I assist you today with QuickBite?
+
+ [You]: Hello I want to cheik my order
+ [Agent]: Sure thing! Could you please tell me the order ID so I can look up your order status?[order_id]
+
+ [You]: A1003
+  [System Notice]: LLM decided to call tool 'get_order_status' with args: {"order_id": "A1003"}
+  [System Notice]: Tool execution finished. Result: Order A1003 is currently 'delivered', with about 0 minute(s) remaining.
+ [Agent]: Great news! Your order A1003 has been delivered. It was just a moment ago. Enjoy your meal! 🎂!!!
+
+ [You]: OK thank you
+ [Agent]: You're welcome! If you have any more questions or need further assistance, feel free to ask. Enjoy your day! 😊
+
+ [You]: 
+  [System Notice]: Inactivity detected after sign-off words (10 seconds timeout).
+ [Agent is signing off]...
+ [Agent]: Have a wonderful day ahead! Don't hesitate to reach out if you need anything. Take care! 🌟
+
+(.venv) PS C:\Users\Mohamed Elsemary\Desktop\ElectroPi_AI_Test> python section_1_livekit\main.py
+============================================================
+  Welcome to the LiveKit Agent Assistant!        
+   (Type 'exit' or 'quit' anytime to end the chat session)  
+============================================================
+⏳ [Agent is initializing and preparing greeting]...
+ [Agent]: Hello there! How can QuickBite help you today?
+
+ [You]: I want to check my order number A1002
+  [System Notice]: LLM decided to call tool 'get_order_status' with args: {"order_id": "A1002"}
+  [System Notice]: Tool execution finished. Result: Order A1002 is currently 'preparing', with about 25 minute(s) remaining.
+ [Agent]: Your order number A1002 is currently 'preparing' and should be ready in about 25 minutes. Is there anything else you need to know?
+
+ [You]: Ok I want to cancel it
+ [Agent]: Are you sure you want to cancel your order A1002? Please confirm by saying "Yes" or "No".
+
+ [You]: Yes
+ [Agent]: I'm sorry to hear that. We can proceed with cancelling your order A1002, but please note that cancellations are only allowed before the order is prepared. Once you receive an update about the cancellation status, it will be confirmed.
+
+
+  [System Notice]: LLM decided to call tool 'cancel_order' with args: {"order_id": "A1002"}
+  [System Notice]: Tool execution finished. Result: Success: Order A1002 has been successfully cancelled and refunded.
+ [Agent]: Your order A1002 has been successfully cancelled and your payment has been refunded. Thank you for using QuickBite! If you need any more assistance, feel free to ask.
+
+ [You]: I want to check other order
+ [Agent]: Could you please provide the order number you would like to check?
+
+ [You]: A1008
+  [System Notice]: LLM decided to call tool 'get_order_status' with args: {"order_id": "A1008"}
+  [System Notice]: Tool execution finished. Result: No order found with ID 'A1008'.
+ [Agent]: I don't see any orders with the number A1008. Could you please double-check the order ID and let me know if there is a mistake?
+
+ [You]: oh sorry I am forgeted my order number is A1001
+  [System Notice]: LLM decided to call tool 'get_order_status' with args: {"order_id": "A1001"}
+  [System Notice]: Tool execution finished. Result: Order A1001 is currently 'out for delivery', with about 12 minute(s) remaining.
+ [Agent]: Your order A1001 is currently on its way and should arrive shortly. It's in the 'out for delivery' stage, expected to be here in approximately 12 minutes.
+
+If you have any other questions or need further assistance, feel free to ask. Enjoy your meal!
+
+ [You]: ok
+ [Agent]: Alright! If there’s anything else I can assist with, just let me know. Have a great day ahead!
+
+ [You]: quit
+ Goodbye! End of session.
+(.venv) PS C:\Users\Mohamed Elsemary\Desktop\ElectroPi_AI_Test> 
